@@ -1,0 +1,18 @@
+* text=auto
+
+*.cs       text diff=csharp
+*.shader   text
+*.hlsl     text
+*.uss      text
+*.md       text
+*.json     text
+
+# Unity YAML: keep as text, never merge automatically
+*.unity    text merge=unityyamlmerge eol=lf
+*.prefab   text merge=unityyamlmerge eol=lf
+*.asset    text merge=unityyamlmerge eol=lf
+*.meta     text merge=unityyamlmerge eol=lf
+*.inputactions text
+
+*.png      binary
+*.jpg      binary
