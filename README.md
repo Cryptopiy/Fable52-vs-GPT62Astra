@@ -19,6 +19,8 @@
 | **Файл, который запускает игру** | `WarStrategy.exe` | `War Strategy.exe` |
 | **Исходный проект Unity** | папка [`Claude Fable 5.2`](Claude%20Fable%205.2) | папка [`GPT 6.2 Astra`](GPT%206.2%20Astra) |
 
+**Промт.** Обе модели получили один и тот же текст: [MASTER_PROMPT.md](MASTER_PROMPT.md). Он на английском, именно в таком виде его и отправили моделям. Можете дать его своей нейросети и сравнить, что получится у неё.
+
 ### Как запустить игру, если вы никогда такого не делали
 
 Unity и другие программы ставить не нужно. Каждая игра запускается одним файлом.
@@ -86,6 +88,8 @@ Two AI models got the same task: build a real-time strategy game in Unity. Each 
 | **Download the game for Windows** | [WarStrategy-ClaudeFable52-Windows.zip](https://github.com/Cryptopiy/Fable52-vs-GPT62Astra/releases/latest/download/WarStrategy-ClaudeFable52-Windows.zip) (39 MB) | [WarStrategy-GPT62Astra-Windows.zip](https://github.com/Cryptopiy/Fable52-vs-GPT62Astra/releases/latest/download/WarStrategy-GPT62Astra-Windows.zip) (38 MB) |
 | **The file that starts the game** | `WarStrategy.exe` | `War Strategy.exe` |
 | **Unity source project** | folder [`Claude Fable 5.2`](Claude%20Fable%205.2) | folder [`GPT 6.2 Astra`](GPT%206.2%20Astra) |
+
+**The prompt.** Both models got the exact same text: [MASTER_PROMPT.md](MASTER_PROMPT.md). Feel free to give it to your own AI model and see what it builds.
 
 ### How to start a game if you have never done this before
 
